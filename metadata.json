@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Imran's Polyclinic",
+  "description": "A professional and modern medical clinic website featuring comprehensive healthcare services, emergency support, and patient-centered care in Tanzania.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
